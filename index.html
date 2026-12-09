@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Bases de Datos para Programación Móvil: SQLite, Room, Firebase, sincronización, seguridad y rendimiento.">
+<title>Bases de Datos para Programación Móvil</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="bg" aria-hidden="true"><i></i><i></i><i></i></div>
+<header class="top">
+  <a class="brand" href="#inicio">BD Móvil</a>
+  <nav><a href="#modulos">Módulos</a><a href="#docente">Docente</a>
+    <button id="theme" class="icon-btn" type="button" aria-label="Cambiar tema">Modo oscuro</button></nav>
+</header>
+<main>
+<section class="hero" id="inicio">
+  <div>
+    <p class="tag">Datos que viajan en tu bolsillo</p>
+    <h1>Bases de Datos para Programación Móvil</h1>
+    <p class="lead">Aprende a guardar, consultar, sincronizar y proteger información en apps de <span id="typed" class="typed"></span></p>
+    <div class="actions">
+      <a class="btn primary" href="#modulos">Explorar módulos</a>
+      <a class="btn ghost" href="https://www.youtube.com/@TecnicosUdeCaldas" target="_blank" rel="noopener">Visita mis cursos completo</a>
+    </div>
+    <div class="stats">
+      <div><b data-n="6">0</b><span>Módulos</span></div>
+      <div><b data-n="12">0</b><span>Temas</span></div>
+      <div><b data-n="6">0</b><span>Laboratorios</span></div>
+    </div>
+  </div>
+  <div class="db" aria-hidden="true"><div class="disk d1"></div><div class="disk d2"></div><div class="disk d3"></div><div class="pulse"></div></div>
+</section>
+
+<section class="progress-wrap">
+  <p>Ruta de aprendizaje: <strong id="progText">0 de 6 módulos abiertos</strong></p>
+  <div class="progress"><span id="progBar"></span></div>
+</section>
+
+<section id="modulos" class="modules">
+  <h2>Módulos del curso</h2>
+  <div class="toolbar">
+    <input id="search" type="search" placeholder="Buscar tema (ej: índice, Room, normalización)" aria-label="Buscar tema">
+    <button class="btn small" id="expandAll" type="button">Abrir todos</button>
+    <button class="btn small" id="collapseAll" type="button">Cerrar todos</button>
+  </div>
+  <div id="accordion"></div>
+  <p id="noResult" class="muted" hidden>No se encontraron temas con esa búsqueda.</p>
+</section>
+
+<section class="teacher" id="docente">
+  <h2>Docente</h2>
+  <p><strong>Ingeniero de Software Andrés Felipe Osorio Quintero</strong></p>
+  <p>Videos, cursos y práctica en el canal de YouTube.</p>
+  <a class="btn primary" href="https://www.youtube.com/@TecnicosUdeCaldas" target="_blank" rel="noopener">Visita mis cursos completo</a>
+</section>
+</main>
+<footer><p>Bases de Datos para Programación Móvil. Docente: Andrés Felipe Osorio Quintero.</p></footer>
+<script src="script.js"></script>
+</body>
+</html>
